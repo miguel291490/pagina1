@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>Bootstrap: Qué Es, Ventajas</title>
+   
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#inicio"> Entendiendo Bootstrap</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="practica1.html">inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="frameworks usados.html">componentes</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+
+        <section class="row mb-5" id="quees">
+            <div class="col-12">
+                <h1 class="text-primary mb-3">¿Qué es Bootstrap?</h1>
+                <p class="lead">Bootstrap es un **framework front-end** de código abierto para desarrollar sitios web responsivos y *mobile-first*. Proporciona plantillas de diseño basadas en HTML y CSS, además de plugins de JavaScript opcionales.</p>
+
+                <div class="alert alert-info text-center" role="alert">
+                    **Objetivo:** Agilizar el desarrollo web y garantizar la compatibilidad con todos los dispositivos.
+                </div>
+                
+                <div id="introCarousel" class="carousel slide border shadow" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#introCarousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#introCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    </div>
+                   <div>
+
+                    <h1>Ventajas y Desventajas de Usar Bootstrap en Desarrollo Web</h1>
+                    <br>
+<p>Bootstrap, el framework de desarrollo front-end más popular, ofrece una solución poderosa y eficiente para la creación de sitios web modernos. Su adopción masiva se debe a una serie de ventajas significativas, pero, como toda herramienta, presenta ciertas limitaciones que deben considerarse en la planificación de cualquier proyecto.
+
+Ventajas (Aceleración y Consistencia)
+La principal fortaleza de Bootstrap es la rapidez y eficiencia en el desarrollo. Al proporcionar una biblioteca exhaustiva de componentes listos para usar (como barras de navegación, botones, formularios y tarjetas), el desarrollador evita tener que escribir código CSS repetitivo desde cero, lo que acorta drásticamente los tiempos de entrega.
+
+Un pilar fundamental es su diseño responsivo inherente y su filosofía Mobile-First. Gracias a su robusto Sistema de Grid de 12 columnas, el diseño se adapta de manera fluida y automática a cualquier tamaño de pantalla (móvil, tableta o escritorio) con solo aplicar las clases adecuadas (.col-md-6, .col-lg-4), garantizando una experiencia de usuario consistente.
+
+Además, Bootstrap asegura la consistencia visual del proyecto. Al utilizar estilos predefinidos y probados, se mantiene una identidad de diseño uniforme a lo largo de todas las páginas, lo que es vital para la marca y para el trabajo en equipo. Finalmente, su vasta comunidad activa y su documentación detallada facilitan la resolución de problemas y garantizan su compatibilidad con los navegadores modernos.
+
+Desventajas (Peso y Uniformidad)
+A pesar de sus beneficios, Bootstrap enfrenta críticas relacionadas principalmente con el tamaño y la uniformidad. El framework es notoriamente "pesado" (o bloated) porque carga una gran cantidad de código CSS y JavaScript necesario para todos sus componentes. Si el desarrollador solo utiliza una pequeña fracción de estas herramientas, se está obligando al usuario a descargar código innecesario, lo que puede ralentizar la carga de la página.
+
+Otra crítica frecuente es el "Bootstrap Look". Si un desarrollador utiliza los estilos predeterminados sin personalizarlos con CSS propio o con temas, el sitio web resultante puede verse genérico y similar a millones de otras páginas en Internet, sacrificando la originalidad del diseño.
+
+Finalmente, su dependencia de clases específicas en el HTML a veces puede llevar a un código HTML verboso o "inflado". En lugar de usar pocas clases semánticas, es común ver muchas clases utilitarias (.mt-3, .pt-2, .d-flex) anidadas en un solo elemento, lo que puede dificultar la lectura y el mantenimiento del código a largo plazo.</p>
+                   </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#introCarousel" data-bs-slide="

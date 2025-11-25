@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <title>Análisis de Componentes Bootstrap</title>
+    
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-info sticky-top">
+        <div class="container-fluid">
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navComponentes" aria-controls="navComponentes" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navComponentes">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link text-white" href="practica1.html">inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="bootstrap.html">boostrap</a></li>
+                    
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+
+        <div class="row mb-5" id="introduccion">
+            <div class="col-12 text-center">
+                <h1 class="display-5 text-primary">Componentes Bootstrap en Acción</h1>
+                <p class="lead">Hemos utilizado siete componentes clave de Bootstrap para construir una página web responsiva y funcional. A continuación, un detalle de su función.</p>
+                
+                <div class="alert alert-success mt-3" role="alert">
+                    **Objetivo:** Mostrar cómo las clases de Bootstrap dan estilo y funcionalidad a nuestro HTML.
+                </div>
+            </div>
+        </div>
+
+        <div class="row mb-5" id="grid">
+            <div class="col-12">
+                <h2 class="mb-4">1. Componentes de Estructura y Estilos</h2>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-header bg-dark text-white">
+                        Grid System & Responsividad
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Clases: `.row`, `.col-lg-X`, etc.</h5>
+                        <p class="card-text">Permite dividir el espacio en 12 columnas. Usamos **`.col-lg-7`** y **`.col-lg-5`** para maquetar la sección de frameworks y **`.col-md-12`** para apilar en móviles.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-header bg-dark text-white">
+                        List Group (Lista Estilizada)
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Clase: `.list-group`</h5>
+                        <p class="card-text">Usado dentro de la tarjeta para listar los frameworks utilizados (HTML5, CSS3, JS, Bootstrap) de manera limpia y organizada.</p>
+                        <ul class="list-group list-group-flush mt-3">
+                            <li class="list-group-item">Item 1</li>
+                            <li class="list-group-item">Item 2</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-12 mb-4">
+                <div class="card shadow h-100">
+                    <div class="card-header bg-dark text-white">
+                        Card (Tarjeta)
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Clases: `.card`, `.card-body`, `.card-header`</h5>
+                        <p class="card-text">Es un contenedor flexible y estilizado usado para agrupar información relevante (como la explicación de los frameworks) de forma modular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row my-5" id="interactivos">
+            <div class="col-12">
+                <h2 class="mb-4">2. Componentes Interactivos (Requieren JS)</h2>
+            </div>
+
+            <div class="col-lg-6 mb-4">
+                 <div class="card shadow">
+                    <div class="card-header bg-primary text-white">
+                        Carousel (Carrusel de Diapositivas)
+                    </div>
+                    <div class="card-body">
+                        <h5 class="card-title">Función: Mostrar imágenes o contenido cíclico.</h5>
+                        <p class="card-text">Utiliza JavaScript para la animación de las diapositivas y los controles de navegación. Clases clave: **`.carousel`** y atributos **`data-bs-slide`**.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-6 mb-4">
+                <h5 class="mb-3">Accordion (Mecanismo de Despliegue)</h5>
+                <div class="accordion" id="acordeonDetalle">
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#descAccordion">
+                                Ver Detalle Técnico
+                            </button>
+                        </h2>
+                        <div id="descAccordion" class="accordion-collapse collapse show">
+                            <div class="accordion-body">
+                                Usa JavaScript para la lógica de mostrar/ocultar paneles y los atributos **`data-bs-toggle="collapse"`** para enlazar el botón con el contenido.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p class="mb-0">Página de análisis creada con 7 componentes de Bootstrap.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+</body>
+</html>
